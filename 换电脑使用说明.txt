@@ -1,0 +1,32 @@
+换到另一台电脑使用：
+
+1. 把整个文件夹复制到另一台 Windows 电脑，建议放到固定位置，例如桌面或 D 盘工具目录。
+2. 双击 install.vbs。
+3. 第一次运行 LibreHardwareMonitor 时，如果系统弹出权限或驱动安装提示，请允许。
+4. 等 10-15 秒，小工具上的温度会从 --°C 变成实际 CPU 温度。
+
+install.vbs 会自动做这些事：
+
+- 给状态栏小工具创建开机启动快捷方式。
+- 通过 Windows 任务计划程序注册温度监控开机静默自启（只在安装这一次点“是”，以后每次开机不再弹窗）。
+- 每次启动 LibreHardwareMonitor 前写入正确配置：
+  - 最小化到托盘
+  - 不开日志
+  - 不显示复杂图表
+  - 开启本机温度接口
+  - 传感器刷新间隔 5 秒
+- 立即启动温度监控和状态栏小工具。
+
+平时如果单独双击 状态栏小工具.exe 且温度监控没在运行，小工具也会自动尝试顺手拉起温度监控。
+
+如果温度还是显示 --°C：
+
+1. 先退出 LibreHardwareMonitor。不要只点右上角关闭，最好在托盘图标右键点 Exit。
+2. 再双击 install.vbs。
+3. 如果杀毒软件拦截 LibreHardwareMonitor 或状态栏小工具，请放行。
+
+注意：
+
+- CPU / 内存 / GPU / 网速不依赖 LibreHardwareMonitor。
+- 只有 CPU 温度依赖 LibreHardwareMonitor。
+- 某些电脑的主板或 CPU 传感器不开放，LibreHardwareMonitor 本身也可能读不到温度，这种情况下小工具会显示 --°C。

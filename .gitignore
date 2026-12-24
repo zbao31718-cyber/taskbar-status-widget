@@ -1,0 +1,17 @@
+# Build and Python cache artifacts
+build/
+dist/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated release artifacts (published via GitHub Releases)
+状态栏小工具.exe
+状态栏小工具_便携版.zip
+
+# Third-party LibreHardwareMonitor binaries (bundled in Releases; download from upstream for local dev)
+tools/LibreHardwareMonitor/*
+!tools/LibreHardwareMonitor/README.txt
+
+# Local agent metadata
+.agents/
