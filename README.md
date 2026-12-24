@@ -11,6 +11,8 @@
 
 它的目标是：不打开任务管理器、不引入重型框架，也能在任务栏上快速看到电脑当前负载。
 
+![Windows 11 任务栏实拍效果](docs/taskbar-preview.png)
+
 ## 下载与快速使用（推荐普通用户）
 
 1. 前往本仓库的 **[GitHub Releases](https://github.com/zbao31718-cyber/taskbar-status-widget/releases)** 页面，下载最新的 `状态栏小工具_便携版.zip`（已内置测温依赖，不需要安装 Python）。

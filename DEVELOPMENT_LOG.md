@@ -215,6 +215,7 @@
 - 新增 `LICENSE`（GNU GPL-3.0）与 `THIRD_PARTY_LICENSES.md`（LibreHardwareMonitor MPL-2.0 第三方声明）。
 - 更新 `.gitignore` 将第三方二进制目录 `tools/LibreHardwareMonitor/*` 排除在源码仓库之外，仅保留 `tools/LibreHardwareMonitor/README.txt` 说明；便携版压缩包通过 GitHub Releases（`v0.2.0`）发布。
 - 更新 `README.md` 补充开源下载指引、源码开发说明与协议章节。
+- 补充脱敏裁剪后的 Windows 11 任务栏实拍效果图 `docs/taskbar-preview.png` 并嵌入 `README.md`。
 
 ## 当前开发结论
 
